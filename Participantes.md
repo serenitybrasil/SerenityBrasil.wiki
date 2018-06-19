@@ -1,10 +1,10 @@
 # Confira abaixo os participantes do grupo Serenity Brasil
 
 **Rolemberg Filho** <br>
-<table>
+<table >
   <tr>
-    <td ><img src="https://avatars2.githubusercontent.com/u/19523455?s=400&u=8f9fa20b6881cfd3d829f60c1f93884099f23128&v=4" width="50%" /></td>
-    <td >Desenvolvedor e Sócio-Diretor na Clínica de Fisioterapia e Reabilitação Vitória Ltda (<a href="www.clinicavitoria.com" target="_blank">www.clinicavitoria.com</a>)<br>
+    <td width="200"><img src="https://avatars2.githubusercontent.com/u/19523455?s=400&u=8f9fa20b6881cfd3d829f60c1f93884099f23128&v=4" width="100%" /></td>
+    <td width="80%">Desenvolvedor e Sócio-Diretor na Clínica de Fisioterapia e Reabilitação Vitória Ltda (<a href="www.clinicavitoria.com" target="_blank">www.clinicavitoria.com</a>)<br>
 Analista de Sistemas<br>
 Asp.NET, Windows Forms, Mobile, Windows Service, C#, SQL Server, e por aí vai....<br>
 de Vitória-ES, atualmente morando em Botucatu-SP<br>
@@ -21,8 +21,8 @@ de Vitória-ES, atualmente morando em Botucatu-SP<br>
 **Euclides Guedes Catunda**<br>
 <table>
   <tr>
-    <td > COLOCAR AQUI LINK DA FOTO <img src="https://github.com/volkanceylan/Serenity/blob/master/Tools/Images/serenity-logo-128.png" width="50%" /></td>
-    <td >Gerente de TI na Nydus Systems Ltda.<br>
+    <td  width="200"><img src="https://scontent.fbau1-1.fna.fbcdn.net/v/t1.0-9/11705205_769446916510423_6091346559724235632_n.jpg?_nc_cat=0&oh=872b65e648c5efc3b2b33b3539dc6c3e&oe=5BB662A9" width="100%" /></td>
+    <td width="80%">Gerente de TI na Nydus Systems Ltda.<br>
 Analista de Sistemas<br>
 Desenvolvedor Asp .Net, C#, Delphi, Softwell Maker<br>
 De: Recife-PE<br>
@@ -38,8 +38,8 @@ De: Recife-PE<br>
 **MODELO** <br>
 <table>
   <tr>
-    <td > COLOCAR AQUI LINK DA FOTO <img src="https://github.com/volkanceylan/Serenity/blob/master/Tools/Images/serenity-logo-128.png" width="50%" /></td>
-    <td >colocar aqui uma descrição<br>
+    <td  width="200"> COLOCAR AQUI LINK DA FOTO <img src="https://github.com/volkanceylan/Serenity/blob/master/Tools/Images/serenity-logo-128.png" width="50%" /></td>
+    <td width="80%">colocar aqui uma descrição<br>
 tecnologias que você usa<br>
 Cidade-UF<br>
 <a href="" target="_blank">Facebook</a><br>
