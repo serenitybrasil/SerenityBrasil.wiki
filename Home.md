@@ -4,7 +4,7 @@ Aqui concentraremos nossas explicações, dúvidas (mesmo aquelas mais simples, 
 
 Sinta-se à vontade para publicar, corrigir, discutir sobre algum assunto ou outra forma de implementação e/ou interpretação, sugerir, etc. Sua participação é o que faz esse grupo crescer!
 
-Curioso para saber quem participa desse grupo? Confira aqui!
+Curioso para saber quem participa desse grupo? [Confira aqui!](https://github.com/rolembergfilho/SerenityBrasil/wiki/Participantes)
 
 Tópicos
 
