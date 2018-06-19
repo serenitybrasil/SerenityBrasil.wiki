@@ -1,15 +1,17 @@
 # Confira abaixo os participantes do grupo Serenity Brasil
 
 **Rolemberg Filho** <br>
-
-{|
-|![](https://avatars2.githubusercontent.com/u/19523455?s=400&u=8f9fa20b6881cfd3d829f60c1f93884099f23128&v=4)
-|Desenvolvedor e Sócio-Diretor na Clínica de Fisioterapia e Reabilitação Vitória Ltda (www.clinicavitoria.com)<br>
+<table>
+  <tr>
+    <td ><img src="https://avatars2.githubusercontent.com/u/19523455?s=400&u=8f9fa20b6881cfd3d829f60c1f93884099f23128&v=4" width="50%" /></td>
+    <td >Desenvolvedor e Sócio-Diretor na Clínica de Fisioterapia e Reabilitação Vitória Ltda (<a href="www.clinicavitoria.com" target="_blank">www.clinicavitoria.com</a>)<br>
 Analista de Sistemas<br>
 Asp.NET, Windows Forms, Mobile, Windows Service, C#, SQL Server, e por aí vai....<br>
-https://www.facebook.com/rolemberg.filho.9<br>
-https://www.linkedin.com/in/rolemberg-filho-9373b133/
-|}
+de Vitória-ES, atualmente morando em Botucatu-SP<br>
+<a href="https://www.facebook.com/rolemberg.filho.9" target="_blank">Facebook</a><br>
+<a href="https://www.linkedin.com/in/rolemberg-filho-9373b133/" target="_blank">Linkedin</a></td>
+  </tr>
+</table>
 
 
 **Julierme Felix**
@@ -17,7 +19,30 @@ https://www.linkedin.com/in/rolemberg-filho-9373b133/
 **Edson Chen Quatenus**
 
 **Euclides Guedes Catunda**<br>
-Gerente de TI na Nydus Systems Ltda.<br>
+<table>
+  <tr>
+    <td > COLOCAR AQUI LINK DA FOTO <img src="https://github.com/volkanceylan/Serenity/blob/master/Tools/Images/serenity-logo-128.png" width="50%" /></td>
+    <td >Gerente de TI na Nydus Systems Ltda.<br>
 Analista de Sistemas<br>
 Desenvolvedor Asp .Net, C#, Delphi, Softwell Maker<br>
-https://www.facebook.com/euclides.catunda
+De: Recife-PE<br>
+<a href="https://www.facebook.com/euclides.catunda" target="_blank">Facebook</a><br>
+<a href="" target="_blank">Linkedin</a></td>
+  </tr>
+</table>
+
+
+
+
+
+**MODELO** <br>
+<table>
+  <tr>
+    <td > COLOCAR AQUI LINK DA FOTO <img src="https://github.com/volkanceylan/Serenity/blob/master/Tools/Images/serenity-logo-128.png" width="50%" /></td>
+    <td >colocar aqui uma descrição<br>
+tecnologias que você usa<br>
+Cidade-UF<br>
+<a href="" target="_blank">Facebook</a><br>
+<a href="" target="_blank">Linkedin</a></td>
+  </tr>
+</table>
