@@ -13,10 +13,7 @@ de Vitória-ES, atualmente morando em Botucatu-SP<br>
   </tr>
 </table>
 
-
-**Julierme Felix**
-
-**Edson Chen Quatenus**
+***
 
 **Euclides Guedes Catunda**<br>
 <table>
@@ -31,9 +28,27 @@ De: Recife-PE<br>
   </tr>
 </table>
 
+***
 
+**Alexandre**
 
+**Edson Chen Quatenus**
 
+**Edward Lemos**
+
+**Julierme Felix**
+
+**Halysson**
+
+**Nelson Rodas**
+
+**Mario Nantes**
+
+**Ricardo Oliveira**
+
+**Wivison Silva**
+
+***
 
 **MODELO** <br>
 <table>
