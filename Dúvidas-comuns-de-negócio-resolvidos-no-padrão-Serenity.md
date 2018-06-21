@@ -1,4 +1,4 @@
-# Sugestão Inicial para alguns tópicos avançados de negócio:
+# Sugestão inicial para alguns tópicos avançados de negócio:
 
 1. Formatação e validação de campos padrões brasileiro, tanto do lado cliente quando do lado servidor, exemplo: CPF, CNPJ, CEP, Insc. Estadual;
 
