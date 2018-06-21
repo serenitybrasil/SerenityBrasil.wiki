@@ -30,7 +30,21 @@ De: Recife-PE<br>
 
 ***
 
-**Alexandre**
+**Alexandre Pezzini** <br>
+<table>
+  <tr>
+    <td  width="200"><img src="https://avatars3.githubusercontent.com/u/20425869?s=460&v=4" width="100%" /></td>
+    <td width="80%">Gerente de Projetos na Gestão de Valor Ltda. (<a href="https://www.gestaodevalor.com.br" target="_blank">www.gestaodevalor.com.br</a>)<br>
+Analista de Sistemas<br>
+MBA Gerenciamento de Projetos de Desenvolvimento de Software<br>
+C#, MVC, Entity Framework, SQL Server, Windows Azure, AWS, TensorFlow, Angular, Progress 4GL, Processing e etc.<br>
+Curitiba-PR<br>
+<a href="https://www.facebook.com/alexandre.pezzini.79" target="_blank">Facebook</a><br>
+<a href="https://www.linkedin.com/in/alexandre-pezzini-09218531/" target="_blank">Linkedin</a></td>
+  </tr>
+</table>
+
+***
 
 **Edson Chen Quatenus**
 
