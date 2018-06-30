@@ -50,19 +50,20 @@ Curitiba-PR<br>
 
 **Edward Lemos**
 
-**Julierme Felix**
+**Julierme Felix** <br>
 <table>
   <tr>
     <td  width="200"><img src="https://avatars3.githubusercontent.com/u/7516443?s=40&v=4" width="100%" /></td>
-    <td width="80%">Técnico de Informática no Colégio Marista (<a href="https://www.marista.edu.br/colatina" target="_blank">www.marista.edu.br/colatina</a>)<br>
+    <td width="80%">Técnico de Informática no Colégio Marista (<a href="https://www.marista.edu.br/colatina" target="_blank">Colégio Marista Colatina</a>)<br>
 Formação:Analista de Sistemas<br>
 Service Desk, Administrador de rede Windows Server 2008 R2<br>
-Entusiasta do desenvolvimento Asp .Net, C#<br>
+Desenvolvedor Asp .Net, C#, Windows Forms<br>
 Colatina-ES<br>
 <a href="https://www.linkedin.com/in/julierme-felix-22161b52" target="_blank">Linkedin</a></td>
   </tr>
 </table>
 
+***
 
 **Halysson**
 
