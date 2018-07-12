@@ -46,10 +46,6 @@ Curitiba-PR<br>
 
 ***
 
-**Edson Chen Quatenus**
-
-**Edward Lemos**
-***
 **Julierme Felix** <br>
 <table>
   <tr>
@@ -65,16 +61,7 @@ Colatina-ES<br>
 
 ***
 
-**Halysson**
-
-**Nelson Rodas**
-
-**Mario Nantes**
-
-**Ricardo Oliveira**
-
-**Wivison Silva**
-
+**AlexSandro Cruz** <br>
 <table>
   <tr>
     <td width="200"><img src="https://avatars1.githubusercontent.com/u/1432454?s=400"/></td>
@@ -92,7 +79,23 @@ Aracaju, SE<br>
 
 ***
 
-**MODELO** <br>
+**Edson Chen Quatenus**
+
+**Edward Lemos**
+
+**Halysson**
+
+**Nelson Rodas**
+
+**Mario Nantes**
+
+**Ricardo Oliveira**
+
+**Wivison Silva**
+
+***
+
+**MODELO - NOME** <br>
 <table>
   <tr>
     <td  width="200"> COLOCAR AQUI LINK DA FOTO <img src="https://github.com/volkanceylan/Serenity/blob/master/Tools/Images/serenity-logo-128.png" width="50%" /></td>
