@@ -82,7 +82,7 @@ Colatina-ES<br>
 PERFIL  <br>
 • Desenvolvedor há mais tempo do que gostaria de admitir.<br>
 • Desenvolvimento de aplicativos móveis e aplicativos web, essencialmente na plataforma .NET.<br>
-• Já trabalhei com Cobol, Turbo Pascal, Turbo C, Clipper e até Delphi (não julguem), mas gosto mesmo é de um C# maroto. De raiz. Sim, tem que ter Javascript e sua stack nessa lista (NodeJs, você está aí?).   <br>
+• Já trabalhei com Cobol, Turbo Pascal, Turbo C, Clipper e até Delphi (não julguem), mas gosto mesmo é de um C# maroto. De raiz. Sim, tem que ter Javascript e sua stack nessa lista (sim, NodeJs, estou falando com você, também).   <br>
 
 Aracaju, SE<br>
 <a href="https://www.facebook.com/CruzAlexSandro" target="_blank">Facebook</a><br>
