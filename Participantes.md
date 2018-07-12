@@ -75,6 +75,21 @@ Colatina-ES<br>
 
 **Wivison Silva**
 
+<table>
+  <tr>
+    <td  width="200"><img src="https://avatars1.githubusercontent.com/u/1432454?s=150" width="50%" /></td>
+    <td width="80%">Desenvolvedor, velho, skatista amador e pianista em formação<br>
+PERFIL  <br>
+• Desenvolvedor há mais tempo do que gostaria de admitir.<br>
+• Desenvolvimento de aplicativos móveis e aplicativos web, essencialmente na plataforma .NET.<br>
+• Já trabalhei com Cobol, Turbo Pascal, Turbo C, Clipper e até Delphi (não julguem), mas gosto mesmo é de um C# maroto. De raiz. Sim, tem que ter Javascript e sua stack nessa lista (NodeJs, você está aí?).   <br>
+
+Aracaju, SE<br>
+<a href="https://www.facebook.com/CruzAlexSandro" target="_blank">Facebook</a><br>
+<a href="" target="_blank">Linkedin</a></td>
+  </tr>
+</table>
+
 ***
 
 **MODELO** <br>
