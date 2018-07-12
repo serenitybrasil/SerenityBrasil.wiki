@@ -77,7 +77,7 @@ Colatina-ES<br>
 
 <table>
   <tr>
-    <td  width="200"><img src="https://avatars1.githubusercontent.com/u/1432454?s=150" width="50%" /></td>
+    <td  width="200"><img src="https://avatars1.githubusercontent.com/u/1432454?s=400" width="50%" /></td>
     <td width="80%">Desenvolvedor, velho, skatista amador e pianista em formação<br>
 PERFIL  <br>
 • Desenvolvedor há mais tempo do que gostaria de admitir.<br>
