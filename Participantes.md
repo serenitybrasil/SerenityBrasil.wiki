@@ -83,7 +83,7 @@ Aracaju, SE<br>
 <br>
 <table>
   <tr>
-    <td  width="200"><img src="https://ikqgxw.dm.files.1drv.com/y4mPYwN-FHVhZU3FHdOo64KtDsNMroOn8Mf-6Xs4gRNINU0_wVfXZoDZrurVq2w3KDEbaGjlBqq_ZN29NiXubs2Ijq3KJbnSxrUXs_PBmPFxCFZzwC5yjIK6LF9-Q-01FRFEFrhduY8r359t1pB1gfp1EDc4lgMu1TPKOEZVeXtnABomjv5zVcvaudC2e71mbnEf26tWZZ4fQIdWKgqXGvS9w?width=169&height=170&cropmode=none" width="169" height="170" /></td>
+    <td  width="200"><img src="https://ikqgxw.dm.files.1drv.com/y4mPYwN-FHVhZU3FHdOo64KtDsNMroOn8Mf-6Xs4gRNINU0_wVfXZoDZrurVq2w3KDEbaGjlBqq_ZN29NiXubs2Ijq3KJbnSxrUXs_PBmPFxCFZzwC5yjIK6LF9-Q-01FRFEFrhduY8r359t1pB1gfp1EDc4lgMu1TPKOEZVeXtnABomjv5zVcvaudC2e71mbnEf26tWZZ4fQIdWKgqXGvS9w?width=169&height=170&cropmode=none" width="100" height="100" /></td>
     <td width="80%">Analista / Dev FullStack WEB , apaixonado por novas tecnologias, análise de performance, testes automatizados em aplicativos Web. Curto um bom Rock e conheçer novos lugares sempre.<br>
 • Framework Genexus WEB(Java e Csharp) e SD(Android e IOS);<br>
 • Framework Ruby on Rails;<br>
