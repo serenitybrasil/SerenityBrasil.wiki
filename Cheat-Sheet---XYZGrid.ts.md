@@ -14,3 +14,10 @@ protected getPagerOptions() {
 	return opt;
 }
 ```
+
+### Remove o QuickSearch
+```
+protected createQuickSearchInput(): void {
+	return null;
+}
+```
