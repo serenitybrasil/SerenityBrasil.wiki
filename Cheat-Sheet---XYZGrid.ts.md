@@ -21,3 +21,13 @@ protected createQuickSearchInput(): void {
 	return null;
 }
 ```
+### Última função a será executada no carregamento do grid ([Créditos](https://github.com/volkanceylan/Serenity/issues/2817))
+```
+protected createView(): Slick.RemoteView<XYZRow> {
+   let view = super.createView();
+   (view as any).onDataLoaded.subscribe((e, ui) => {
+	[COMANDOS AQUI]
+   });
+   return view;
+} 
+```
