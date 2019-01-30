@@ -2,6 +2,20 @@
 
 1. Formatação e validação de campos padrões brasileiro, tanto do lado cliente quando do lado servidor, exemplo: CPF, CNPJ, CEP, Insc. Estadual;
 
+```
+    public class XYZForm
+    {
+        [MaskedEditor(Mask = "99.999.999/9999-99")]
+        public String CampoCNPJ { get; set; }
+
+        [MaskedEditor(Mask = "999.999.999-99")]
+        public String CampoCPF { get; set; }
+
+        [MaskedEditor(Mask = "99999-999")]
+        public String CampoCEP { get; set; }
+    }
+```
+
 2. Callbacks de criação , exclusão de novos registros após incluir, após atualizar e após excluir, fazendo lançamentos em outras tabelas ou na mesma tabela do formulário;
 
 3. Configuração dos logs de auditorias nas tabelas;
