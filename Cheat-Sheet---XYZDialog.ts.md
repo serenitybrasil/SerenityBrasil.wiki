@@ -11,3 +11,60 @@ protected updateInterface() {
 	this.applyChangesButton.hide();
 }
 ```
+### Máscara de CPF/CNPJ no mesmo campo
+
+Uso(Colocar no construtor):
+```
+//Coloca a máscara de CPF/CNPJ no mesmo campo
+applyMaskCPFCNPJ(this.form.NiBeneficiario.element);
+```
+
+
+```
+
+/**
+ * Implementa a máscara de CPF/CNPJ em um campo de texto
+ * Detalhe: Limitar o campo na Row para 18 characteres e.g: [Size(18)]
+ * @param elemento elemento do tipo <input type='text'> onde a máscara será aplicado
+ */
+public static applyMaskCPFCNPJ(elemento: JQuery) {
+	elemento.keyup(() => {
+		Utils.maskCPFCNPJ(elemento)
+	});
+}
+
+private static maskCPFCNPJ(elemento: JQuery) {
+
+	let valorTexto = elemento.val();
+
+	valorTexto = valorTexto.replace(/\D/g, "");
+
+	if (valorTexto.length <= 11) {
+		valorTexto = this.formatCpf(valorTexto);
+	}
+	else {
+		valorTexto = this.formatCnpj(valorTexto);
+	}
+	elemento.val(valorTexto);
+}
+
+
+public static formatCpf(v: string) {
+	v = v.replace(/\D/g, ""); //Remove tudo o que não é dígito
+	v = v.replace(/(\d{3})(\d)/, "$1.$2"); //Coloca um ponto entre o terceiro e o quarto dígitos
+	v = v.replace(/(\d{3})(\d)/, "$1.$2"); //Coloca um ponto entre o terceiro e o quarto dígitos
+	//de novo (para o segundo bloco de números)
+	v = v.replace(/(\d{3})(\d{1,2})$/, "$1-$2"); //Coloca um hífen entre o terceiro e o quarto dígitos
+	return v;
+}
+
+public static formatCnpj(v: string) {
+	v = v.replace(/\D/g, ""); //Remove tudo o que não é dígito
+	v = v.replace(/^(\d{2})(\d)/, "$1.$2"); //Coloca ponto entre o segundo e o terceiro dígitos
+	v = v.replace(/^(\d{2})\.(\d{3})(\d)/, "$1.$2.$3"); //Coloca ponto entre o quinto e o sexto dígitos
+	v = v.replace(/\.(\d{3})(\d)/, ".$1/$2"); //Coloca uma barra entre o oitavo e o nono dígitos
+	v = v.replace(/(\d{4})(\d)/, "$1-$2"); //Coloca um hífen depois do bloco de quatro dígitos
+	return v;
+}
+
+```
