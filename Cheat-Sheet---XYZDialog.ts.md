@@ -13,7 +13,7 @@ protected updateInterface() {
 ```
 ### Máscara de CPF/CNPJ no mesmo campo
 
-Uso(Colocar no construtor):
+Uso **(Colocar no construtor)**:
 ```
 //Coloca a máscara de CPF/CNPJ no mesmo campo
 applyMaskCPFCNPJ(this.form.NiBeneficiario.element);
