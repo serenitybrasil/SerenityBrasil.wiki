@@ -11,7 +11,7 @@ protected updateInterface() {
 	this.applyChangesButton.hide();
 }
 ```
-### Máscara de CPF/CNPJ no mesmo campo
+### Máscara de CPF/CNPJ no mesmo campo (Créditos: https://elcio.com.br/ajax/mascara/)
 
 Uso **(Colocar no construtor)**:
 ```
@@ -25,6 +25,7 @@ applyMaskCPFCNPJ(this.form.NiBeneficiario.element);
 /**
  * Implementa a máscara de CPF/CNPJ em um campo de texto
  * Detalhe: Limitar o campo na Row para 18 characteres e.g: [Size(18)]
+ * Créditos: https://elcio.com.br/ajax/mascara/
  * @param elemento elemento do tipo <input type='text'> onde a máscara será aplicado
  */
 public static applyMaskCPFCNPJ(elemento: JQuery) {
