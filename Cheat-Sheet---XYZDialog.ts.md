@@ -1,7 +1,7 @@
 ### Modificar o título:
 ```
 protected updateTitle(): void {
-	this.dialogTitle = "Novo Título"
+    this.dialogTitle = (this.isNew()) ? "Novo XYZ" : "Editar XYZ";
 }
 ```
 ### Esconder Botões (Nesse exemplo, está removendo o botão de "Aplicar alterações")
