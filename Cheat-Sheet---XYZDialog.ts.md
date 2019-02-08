@@ -13,10 +13,13 @@ protected updateInterface() {
 ```
 ### Máscara de CPF/CNPJ no mesmo campo (Créditos: https://elcio.com.br/ajax/mascara/)
 
-Uso **(Colocar no construtor)**:
+Uso:
 ```
-//Coloca a máscara de CPF/CNPJ no mesmo campo
-applyMaskCPFCNPJ(this.form.NiBeneficiario.element);
+protected afterLoadEntity() {
+        super.afterLoadEntity();
+        //Coloca a máscara de CPF/CNPJ no mesmo campo
+        this.Utils.applyMaskCPFCNPJ(this.form.NiBeneficiario.element);
+}
 ```
 
 
@@ -29,8 +32,9 @@ applyMaskCPFCNPJ(this.form.NiBeneficiario.element);
  * @param elemento elemento do tipo <input type='text'> onde a máscara será aplicado
  */
 public static applyMaskCPFCNPJ(elemento: JQuery) {
-	elemento.keyup(() => {
-		Utils.maskCPFCNPJ(elemento)
+	Utils.maskCPFCNPJ(elemento)
+        elemento.keyup(() => {
+	Utils.maskCPFCNPJ(elemento)
 	});
 }
 
