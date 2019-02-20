@@ -31,3 +31,11 @@ protected createView(): Slick.RemoteView<XYZRow> {
    return view;
 } 
 ```
+
+
+### Refresh/Atualização manual da grid
+```
+var self = this; //Ficar esperto com isso, dependendo os comandos forem executados, o this pode retornar diferente.
+self.slickGrid.invalidateAllRows();
+self.refresh();
+```
