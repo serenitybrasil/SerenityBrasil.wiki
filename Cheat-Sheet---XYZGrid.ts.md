@@ -39,3 +39,14 @@ var self = this; //Ficar esperto com isso, dependendo os comandos forem executad
 self.slickGrid.invalidateAllRows();
 self.refresh();
 ```
+
+### Filtro no grid modificando a criteria da requisição do List pelo frontend ([Créditos](https://github.com/volkanceylan/Serenity/issues/4037#issuecomment-434314076))
+```
+protected onViewSubmit() {
+    //Define a criteria da requisição List que será enviada para o Backend
+    var request = this.view.params as Serenity.ListRequest;
+    request.Criteria = Serenity.Criteria.and(request.Criteria, [[XYZRow.Fields.Campo], "=", "ValorProcurado"]);
+    return true;
+}
+```
+
