@@ -1,3 +1,13 @@
+### Opções disponíveis no Construtor
+```
+constructor(container: JQuery) {
+    super(container);
+    this.setTitle("Novo Título"); //Define um novo título para a grid
+    this.titleDiv.hide();         //Esconde o título (titleDiv é um objeto Jquery, pode ser manipulado como quiser)
+}
+
+```
+
 ### Mudar o valor padrão do PageSize(Resultados que serão mostrados por busca) e as opções padrão do Dropdown
 ```
 protected getViewOptions() {
